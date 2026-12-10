@@ -11,24 +11,66 @@
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!" />
+        android:layout_gravity="center"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:text="KALKULATOR SYSTEMÓW LICZBOWYCH" />
 
     <EditText
         android:id="@+id/editTextText"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:ems="10"
-        android:inputType="text"
-        android:text="Name" />
+        android:inputType="number"
+        android:hint="0" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Z" />
+
+        <Spinner
+            android:id="@+id/spinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/systemy"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Na" />
+
+        <Spinner
+            android:id="@+id/spinner2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/systemy"
+            android:layout_weight="1" />
+    </LinearLayout>
 
     <androidx.gridlayout.widget.GridLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_gravity="center"
         app:columnCount="4"
         app:rowCount="4">
 
         <Button
-            android:id="@+id/button"
+            android:id="@+id/button0"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0" />
+
+        <Button
+            android:id="@+id/button1"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="1" />
@@ -82,46 +124,52 @@
             android:text="9" />
 
         <Button
-            android:id="@+id/button10"
+            android:id="@+id/buttonA"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="A" />
 
         <Button
-            android:id="@+id/button11"
+            android:id="@+id/buttonB"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="B" />
 
         <Button
-            android:id="@+id/button12"
+            android:id="@+id/buttonC"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="C" />
 
         <Button
-            android:id="@+id/button13"
+            android:id="@+id/buttonD"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="D" />
 
         <Button
-            android:id="@+id/button14"
+            android:id="@+id/buttonE"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="E" />
 
         <Button
-            android:id="@+id/button15"
+            android:id="@+id/buttonF"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="F" />
-
-        <Button
-            android:id="@+id/button16"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Button" />
     </androidx.gridlayout.widget.GridLayout>
+
+    <Button
+        android:id="@+id/buttonPolicz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Policz" />
+
+    <Button
+        android:id="@+id/buttonWyczysc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Wyczyść" />
 
 </LinearLayout>
