@@ -69,6 +69,8 @@ public class MainActivity extends AppCompatActivity {
         buttonE.setEnabled(false);
         buttonF.setEnabled(false);
 
+        Button[] buttons = {button0, button1, button2, button3, button4, button5, button6, button7, button8, button9, buttonA, buttonB, buttonC, buttonD, buttonE, buttonF};
+
         spinnerZ = findViewById(R.id.spinner);
         spinnerNa = findViewById(R.id.spinner2);
 
@@ -187,56 +189,12 @@ public class MainActivity extends AppCompatActivity {
             public void onItemSelected(AdapterView<?> parent, View view, int position, long id)
             {
                 String selectedItem = parent.getItemAtPosition(position).toString();
-                    switch (selectedItem) {
-                        case "2":
-                            button0.setEnabled(true);
-                            button1.setEnabled(true);
-                            break;
-
-                        case "8":
-                            button0.setEnabled(true);
-                            button1.setEnabled(true);
-                            button2.setEnabled(true);
-                            button3.setEnabled(true);
-                            button4.setEnabled(true);
-                            button5.setEnabled(true);
-                            button6.setEnabled(true);
-                            button7.setEnabled(true);
-                            button8.setEnabled(true);
-                            break;
-
-                        case "10":
-                            button0.setEnabled(true);
-                            button1.setEnabled(true);
-                            button2.setEnabled(true);
-                            button3.setEnabled(true);
-                            button4.setEnabled(true);
-                            button5.setEnabled(true);
-                            button6.setEnabled(true);
-                            button7.setEnabled(true);
-                            button8.setEnabled(true);
-                            button9.setEnabled(true);
-                            break;
-
-                        case "16":
-                            button0.setEnabled(true);
-                            button1.setEnabled(true);
-                            button2.setEnabled(true);
-                            button3.setEnabled(true);
-                            button4.setEnabled(true);
-                            button5.setEnabled(true);
-                            button6.setEnabled(true);
-                            button7.setEnabled(true);
-                            button8.setEnabled(true);
-                            button9.setEnabled(true);
-                            buttonA.setEnabled(true);
-                            buttonB.setEnabled(true);
-                            buttonC.setEnabled(true);
-                            buttonD.setEnabled(true);
-                            buttonE.setEnabled(true);
-                            buttonF.setEnabled(true);
-                            break;
-                    }
+                for(int i = 0; i < Integer.parseInt(selectedItem); i++){
+                    buttons[i].setEnabled(true);
+                }
+                for(int i = Integer.parseInt(selectedItem); i < 16; i++){
+                        buttons[i].setEnabled(false);
+                }
             }
             public void onNothingSelected(AdapterView<?> parent)
             {
